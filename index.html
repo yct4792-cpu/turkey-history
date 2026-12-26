@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>土耳其历代全史</title>
+<meta name="theme-color" content="#c8102e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="土耳其史">
 <meta name="claude:search" content="一个中英双语的土耳其与安纳托利亚通史网页，从哥贝克力石阵、加泰土丘、赫梯、吕底亚、拜占庭、塞尔柱、奥斯曼帝国到今天的土耳其共和国。分为时间轴、时期、君主、大事、故事、地图、人物、关系图、法律改革、影音、中外对照、图表等标签页，点开任何条目都能在弹窗里读详情、直接阅读维基百科、看图片和纪录片。地图把各时期疆域与今日土耳其国界对照，并列出古今地名。明亮的红白配色，适合手机阅读，类似历史年表或帝王世系表。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
@@ -350,5 +357,10 @@ header.top .wrap{flex-wrap:wrap}
 <script src="data-misc.js"></script>
 <script src="map-base.js"></script>
 <script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude|anthropic/i.test(location.hostname)) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+</script>
 </body>
 </html>
